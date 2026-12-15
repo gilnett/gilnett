@@ -29,10 +29,11 @@
 Author of production mods for the [Windhawk](https://windhawk.net/) platform, focusing on low-level Win32 hooks, memory safety, and thread-safe OS tuning:
 
 #### Published Mods:
+- **[Everything in File Explorer](https://windhawk.net/mods/everything-in-file-explorer)**: Replaces File Explorer search with instant Everything results directly in your folder.
 - **[Explorer Fast Navigation](https://windhawk.net/mods/explorer-fast-navigation)**: Improves File Explorer navigation latency and eliminates redraw flicker.
-- **[Hide Taskbar Tooltips](https://windhawk.net/mods/hide-taskbar-tooltips)**: Suppresses native Windows 11 XAML hover tooltips in Explorer, with selective area filtering for taskbar apps and tray icons.
-- **[Smart Process Priority & RAM Optimizer](https://windhawk.net/mods/smart-process-priority-ram-optimizer)**: Dynamic working-set memory trimming, background CPU throttling, and intelligent priority scheduling.
-- **[Taskbar Volume Percentage Indicator](https://windhawk.net/mods/taskbar-volume-percentage)**: Replaces the Windows 11 system tray volume icon with real-time master volume level percentage.
+- **[Hide Taskbar Tooltips](https://windhawk.net/mods/hide-taskbar-tooltips)**: Suppresses native Windows 11 XAML hover tooltips in Explorer, with selective area filtering and optional hover delay tuning.
+- **[Smart Process Priority & RAM Optimizer](https://windhawk.net/mods/smart-process-priority-ram-optimizer)**: Boosts foreground responsiveness, shields audio, network, and AI workloads, throttles runaway background CPU, and safely reclaims idle memory.
+- **[Taskbar Volume Percentage Indicator](https://windhawk.net/mods/taskbar-volume-percentage)**: Customizes the Windows 11 taskbar volume indicator with real-time percentage, custom colors, and styles.
 
 ---
 
